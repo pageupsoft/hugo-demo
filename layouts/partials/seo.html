@@ -1,0 +1,6 @@
+{{ $desc := or .Params.description site.Params.description }}
+<meta name="description" content="{{ $desc }}">
+<meta property="og:title" content="{{ .Title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:type" content="{{ if .IsHome }}website{{ else }}article{{ end }}">
+<meta property="og:url" content="{{ .Permalink }}">

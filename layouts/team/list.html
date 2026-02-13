@@ -1,0 +1,16 @@
+{{ define "main" }}
+  <div class="hero">
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.description }}<p>{{ . }}</p>{{ end }}
+  </div>
+
+  <div class="grid">
+    {{ range site.Data.team }}
+      <div class="card" style="grid-column: span 4;">
+        <h3 style="margin-top:0;">{{ .emoji }} {{ .name }}</h3>
+        <p class="muted"><b>{{ .role }}</b></p>
+        <p class="muted">{{ .superpower }}</p>
+      </div>
+    {{ end }}
+  </div>
+{{ end }}

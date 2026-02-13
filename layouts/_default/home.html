@@ -1,0 +1,29 @@
+{{ define "main" }}
+  <div class="hero">
+    <h1>{{ .Title }}</h1>
+    <p>{{ .Params.description }}</p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Blog</h3>
+      <p>List template, single template, taxonomies, and summaries.</p>
+      <p class="meta"><a href="{{ relLangURL "/posts/" }}">Open blog →</a></p>
+    </div>
+    <div class="card">
+      <h3>Team</h3>
+      <p>Data-driven page rendered from <span class="mono">data/team.yaml</span>.</p>
+      <p class="meta"><a href="{{ relLangURL "/team/" }}">Meet the team →</a></p>
+    </div>
+    <div class="card">
+      <h3>Shortcodes</h3>
+      <p>Reusable “callout” blocks inside Markdown.</p>
+      <p class="meta">Try editing <span class="mono">content/_index.md</span>.</p>
+    </div>
+    <div class="card">
+      <h3>Search</h3>
+      <p>JSON output + tiny client-side search.</p>
+      <p class="meta"><a href="{{ relLangURL "/search/" }}">Try search →</a></p>
+    </div>
+  </div>
+{{ end }}

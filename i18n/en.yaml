@@ -1,0 +1,10 @@
+- id: nav_home
+  translation: "Home"
+- id: nav_blog
+  translation: "Blog"
+- id: nav_team
+  translation: "Team"
+- id: nav_search
+  translation: "Search"
+- id: footer_built_with
+  translation: "Built with Hugo. No servers were harmed."

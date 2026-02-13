@@ -1,0 +1,10 @@
+<nav class="nav">
+  <div class="brand"><a href="{{ site.BaseURL }}">{{ site.Title }}</a></div>
+  <div class="nav-links">
+    <a href="{{ site.BaseURL }}">{{ i18n "nav_home" }}</a>
+    <a href="{{ relLangURL "/posts/" }}">{{ i18n "nav_blog" }}</a>
+    <a href="{{ relLangURL "/team/" }}">{{ i18n "nav_team" }}</a>
+    <a href="{{ relLangURL "/search/" }}">{{ i18n "nav_search" }}</a>
+    <span class="badge">⚡ build-time site</span>
+  </div>
+</nav>

@@ -1,0 +1,32 @@
+baseURL = "https://greenyellow-dragonfly-821550.hostingersite.com/"
+languageCode = "en"
+title = "Hugo Demo — Fast, Friendly, & Slightly Funny"
+enableRobotsTXT = true
+paginate = 6
+summaryLength = 18
+
+# i18n settings must be top-level (NOT inside [permalinks])
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+
+[outputs]
+home = ["HTML", "RSS", "JSON"]
+
+[taxonomies]
+tag = "tags"
+category = "categories"
+
+[permalinks]
+posts = "/blog/:year/:month/:slug/"
+
+[languages]
+  [languages.en]
+    languageName = "English"
+    weight = 1
+  [languages.hi]
+    languageName = "हिन्दी"
+    weight = 2
+
+[params]
+description = "A tiny Hugo site showing content, templates, taxonomies, data pages, shortcodes, and assets."
+author = "Amit Dubey"

@@ -1,0 +1,19 @@
+{{ define "main" }}
+  <div class="hero">
+    <h1>{{ .Title }}</h1>
+    <p class="muted">A tidy index of terms. (Organized chaos, but organized.)</p>
+  </div>
+
+  <div class="article">
+    <ul class="postlist">
+      {{ range .Data.Terms.Alphabetical }}
+        <li>
+          <div style="font-weight:800;">
+            <a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a>
+            <span class="meta"> — {{ .Count }} items</span>
+          </div>
+        </li>
+      {{ end }}
+    </ul>
+  </div>
+{{ end }}

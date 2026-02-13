@@ -1,0 +1,17 @@
+{{ define "main" }}
+  <div class="article">
+    <h1>{{ .Title }}</h1>
+    <div class="meta">
+      {{ if .Date }}Published {{ .Date.Format "2006-01-02" }}{{ end }}
+      {{ with .Params.categories }} •
+        {{ range . }}<span class="badge">📁 <a href="{{ (path.Join "/categories" .) | relLangURL }}">{{ . }}</a></span>{{ end }}
+      {{ end }}
+      {{ with .Params.tags }}
+        {{ range . }}<span class="badge">🏷️ <a href="{{ (path.Join "/tags" .) | relLangURL }}">{{ . }}</a></span>{{ end }}
+      {{ end }}
+    </div>
+    <div class="content">
+      {{ .Content }}
+    </div>
+  </div>
+{{ end }}

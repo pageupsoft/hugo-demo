@@ -1,0 +1,17 @@
+{{ define "main" }}
+  <div class="hero">
+    <h1>{{ .Title }}</h1>
+    <p class="muted">Pages tagged with this term.</p>
+  </div>
+
+  <div class="article">
+    <ul class="postlist">
+      {{ range .Pages }}
+        <li>
+          <div style="font-weight:800;"><a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
+          <div class="meta">{{ .Date.Format "2006-01-02" }} • {{ .Summary }}</div>
+        </li>
+      {{ end }}
+    </ul>
+  </div>
+{{ end }}

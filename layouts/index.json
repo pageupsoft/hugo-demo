@@ -1,0 +1,10 @@
+{{- $pages := where site.RegularPages "Params.draft" "ne" true -}}
+{{- $out := slice -}}
+{{- range $pages -}}
+  {{- $out = $out | append (dict
+    "title" .Title
+    "url" .RelPermalink
+    "summary" (plainify .Summary)
+  ) -}}
+{{- end -}}
+{{- $out | jsonify -}}

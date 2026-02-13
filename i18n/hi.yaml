@@ -1,0 +1,10 @@
+- id: nav_home
+  translation: "मुखपृष्ठ"
+- id: nav_blog
+  translation: "ब्लॉग"
+- id: nav_team
+  translation: "टीम"
+- id: nav_search
+  translation: "खोज"
+- id: footer_built_with
+  translation: "Hugo से बनाया गया। किसी सर्वर को नुकसान नहीं हुआ।"

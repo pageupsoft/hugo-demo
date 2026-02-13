@@ -1,0 +1,6 @@
+{{ $type := (.Get "type") | default "info" }}
+{{ $title := (.Get "title") | default "Note" }}
+<div class="callout {{ $type }}">
+  <div class="title">{{ $title }}</div>
+  <div class="body">{{ .Inner | markdownify }}</div>
+</div>
